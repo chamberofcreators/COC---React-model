@@ -1,0 +1,8 @@
+CREATE TABLE feedback (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  mood TEXT NOT NULL,
+  category TEXT NOT NULL,
+  message TEXT NOT NULL,
+  page TEXT NOT NULL DEFAULT '',
+  created_at INTEGER NOT NULL
+);

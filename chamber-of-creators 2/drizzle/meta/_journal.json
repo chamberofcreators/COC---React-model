@@ -1,0 +1,244 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1797708873526,
+      "tag": "0001_initial",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1797708873526,
+      "tag": "0002_chamber_v2_tables",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1797711162320,
+      "tag": "0003_add_gender_selection",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1797744446532,
+      "tag": "0004_add_pilot_reservations",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1797745554380,
+      "tag": "0005_add_account_auth_settings_plan",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1797745791405,
+      "tag": "0006_add_session_token_hash",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1797745977471,
+      "tag": "0007_add_otp_challenges",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "6",
+      "when": 1797764457833,
+      "tag": "0008_add_studio_community_notifications_handle_upi",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "6",
+      "when": 1797767726641,
+      "tag": "0009_add_account_created_at_for_ai_first_month",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "6",
+      "when": 1797770692918,
+      "tag": "0010_add_disputes_and_reports",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "6",
+      "when": 1797912178400,
+      "tag": "0011_demo_city_ballari_to_bengaluru",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "6",
+      "when": 1797912345876,
+      "tag": "0012_creator_crafts_services_portfolio",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "6",
+      "when": 1797918110424,
+      "tag": "0013_add_masked_contact_fields",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "6",
+      "when": 1797929231697,
+      "tag": "0014_minimal_demo_copy",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "6",
+      "when": 1797932964035,
+      "tag": "0015_add_daily_tips_and_post_saves",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "6",
+      "when": 1797932964035,
+      "tag": "0016_add_saved_items_per_account",
+      "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "6",
+      "when": 1797933328255,
+      "tag": "0017_add_connection_requests",
+      "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "6",
+      "when": 1797933770871,
+      "tag": "0018_add_external_deals",
+      "breakpoints": true
+    },
+    {
+      "idx": 18,
+      "version": "6",
+      "when": 1797934065297,
+      "tag": "0019_add_collab_preference",
+      "breakpoints": true
+    },
+    {
+      "idx": 19,
+      "version": "6",
+      "when": 1797934210140,
+      "tag": "0020_add_brand_instagram_linked",
+      "breakpoints": true
+    },
+    {
+      "idx": 20,
+      "version": "6",
+      "when": 1797936761444,
+      "tag": "0021_demo_email_domain_chamberofcreators",
+      "breakpoints": true
+    },
+    {
+      "idx": 21,
+      "version": "6",
+      "when": 1797943788206,
+      "tag": "0022_add_feedback",
+      "breakpoints": true
+    },
+    {
+      "idx": 22,
+      "version": "6",
+      "when": 1797945688504,
+      "tag": "0023_add_social_auth_provider",
+      "breakpoints": true
+    },
+    {
+      "idx": 23,
+      "version": "6",
+      "when": 1797945963097,
+      "tag": "0024_add_recovery_code_hash",
+      "breakpoints": true
+    },
+    {
+      "idx": 24,
+      "version": "6",
+      "when": 1797947550392,
+      "tag": "0025_brand_not_local_brand_copy",
+      "breakpoints": true
+    },
+    {
+      "idx": 25,
+      "version": "6",
+      "when": 1798009365783,
+      "tag": "0026_demo_gigs_to_bengaluru",
+      "breakpoints": true
+    },
+    {
+      "idx": 26,
+      "version": "6",
+      "when": 1798009452086,
+      "tag": "0027_weekend_stay_gig_title",
+      "breakpoints": true
+    },
+    {
+      "idx": 27,
+      "version": "6",
+      "when": 1798016200774,
+      "tag": "0028_add_visitor_queries",
+      "breakpoints": true
+    },
+    {
+      "idx": 28,
+      "version": "6",
+      "when": 1798017587049,
+      "tag": "0029_trust_blockers_party_only_state_plans_brandkit",
+      "breakpoints": true
+    },
+    {
+      "idx": 29,
+      "version": "6",
+      "when": 1798018383145,
+      "tag": "0030_applicant_snapshots_and_status",
+      "breakpoints": true
+    },
+    {
+      "idx": 30,
+      "version": "6",
+      "when": 1798018453808,
+      "tag": "0031_reset_demo_deal_state",
+      "breakpoints": true
+    },
+    {
+      "idx": 31,
+      "version": "6",
+      "when": 1798018562249,
+      "tag": "0032_immutable_party_ids",
+      "breakpoints": true
+    },
+    {
+      "idx": 32,
+      "version": "6",
+      "when": 1798034105703,
+      "tag": "0033_direct_payment_no_escrow",
+      "breakpoints": true
+    },
+    {
+      "idx": 33,
+      "version": "6",
+      "when": 1798121973410,
+      "tag": "0034_monthly_barter_match",
+      "breakpoints": true
+    }
+  ]
+}

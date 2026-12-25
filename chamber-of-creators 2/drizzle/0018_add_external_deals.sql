@@ -1,0 +1,15 @@
+CREATE TABLE external_deals (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  actor TEXT NOT NULL,
+  client_name TEXT NOT NULL,
+  contact TEXT NOT NULL DEFAULT '',
+  work TEXT NOT NULL,
+  amount INTEGER NOT NULL,
+  advance INTEGER NOT NULL DEFAULT 0,
+  advance_paid INTEGER NOT NULL DEFAULT 0,
+  balance_paid INTEGER NOT NULL DEFAULT 0,
+  deadline TEXT NOT NULL DEFAULT '',
+  notes TEXT NOT NULL DEFAULT '',
+  stage TEXT NOT NULL DEFAULT 'created',
+  created_at INTEGER NOT NULL
+);

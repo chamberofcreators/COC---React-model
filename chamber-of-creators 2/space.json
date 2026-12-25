@@ -1,0 +1,8 @@
+{
+  "description": "Chamber of Creators, a two-sided platform connecting regional Indian creators and brands, with creator discovery, rate cards, availability, portfolio profiles, open briefs, and deal tracking.",
+  "entry": "client/dist/index.html",
+  "name": "Chamber of Creators V3",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "chamber-of-creators-v2"
+}
